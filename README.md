@@ -6,16 +6,12 @@
 
 👉 **Live:** https://dsaflowbot.duckdns.org/
 
----
-
 ## 🧰 Tech Stack
 - **Backend:** Django
 - **Frontend:** HTML + CSS + JavaScript
 - **Database:** SQLite
 - **AI Layer:** Python scripts for roadmap and flow generation
 - **Deployment:** Hostinger (custom domain)
-
----
 
 ## 🚀 Features (What Users Can Do)
 - ✍️ **Sign up & authenticate** with email verification
@@ -25,8 +21,6 @@
 - 📝 **Practice structured flows** following the generated roadmap
 - 🔄 **Regenerate roadmaps** if not satisfied with the initial plan
 - 🔒 **Manage account** with password reset functionality
-
----
 
 ## ⚙️ Process (How It Works)
 
@@ -105,8 +99,6 @@ PHASE 6: DATABASE STORAGE & DELIVERY
 └──────────────────────────────────────────┘
 ```
 
----
-
 ## 📚 What I Learned
 - Building full-stack applications with Django + vanilla JavaScript
 - Email verification flows and authentication patterns
@@ -114,8 +106,6 @@ PHASE 6: DATABASE STORAGE & DELIVERY
 - Database design for multi-user platforms with SQLite
 - Deployment and server management fundamentals
 - User experience optimization for learning platforms
-
----
 
 ## 🎥 Demo Video
 https://github.com/user-attachments/assets/03331bea-c8f2-4ec4-94e0-ef9a856c6188
